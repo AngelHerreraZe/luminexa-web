@@ -1,0 +1,1 @@
+Objetivo: MVP (PB-1, PB-2, PB-3, PB-5, PB-6, PB-9). Capacidad y riesgos definidos.

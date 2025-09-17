@@ -1,0 +1,1 @@
+Roles, eventos, artefactos y DoD/DoR definidos para Luminexa (ver Sprint_Planning_Sprint1.md).
